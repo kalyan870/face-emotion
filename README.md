@@ -8,6 +8,11 @@ The application combines **Next.js, React, TypeScript, Python, FastAPI, MediaPip
 
 ## Live Demo
 
+
+![Live screenshot of Face Emotion AI](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://face-emotion-frontend.vercel.app/)
+
 - **Frontend:** [face-emotion-frontend.vercel.app](https://face-emotion-frontend.vercel.app)
 - **Backend:** [face-emotion-backend-q6ra.onrender.com](https://face-emotion-backend-q6ra.onrender.com)
 
