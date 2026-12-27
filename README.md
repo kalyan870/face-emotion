@@ -1,5 +1,13 @@
 # Face Emotion AI
 
+<!-- live-demo:start -->
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Open_App-087F6D?style=for-the-badge)](https://face-emotion-frontend.vercel.app/)
+
+🌐 **Live App:** [https://face-emotion-frontend.vercel.app/](https://face-emotion-frontend.vercel.app/)
+
+<!-- live-demo:end -->
+
+
 [![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Fface-emotion-181717?style=flat-square&logo=github)](https://github.com/kalyan870/face-emotion) [![Primary language](https://img.shields.io/badge/Primary%20language-Procfile-2563eb?style=flat-square)](https://github.com/kalyan870/face-emotion) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://face-emotion-frontend.vercel.app/)
 
 Face Emotion AI is a real-time computer vision web application that detects faces through a webcam, tracks facial landmarks, analyzes facial expressions, and provides real-time emotion analytics.
